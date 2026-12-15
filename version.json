@@ -1,0 +1,5 @@
+{
+  "version": "1.0.4",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-1.0.4.zip",
+  "notes": "Auto-update চালু — এখন থেকে Premiere Pro plugin থেকেই এক click-এ update হবে, আর file download লাগবে না। Diagnostic report-ও আছে: Settings থেকে Copy diagnostic report চাপ দিয়ে Muse-কে পাঠাও।"
+}
