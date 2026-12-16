@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-1.1.1.zip",
-  "notes": "v1.1.1: auto-update extract path fixed (Windows /C: drive bug). NOTE: v1.0.4's updater itself is broken, so install v1.1.1 once manually via installer; after that in-panel updates work."
+  "version": "1.2.0",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-1.2.0.zip",
+  "notes": "v1.2.0: AR Academy Color Studio (hue drag fixed, colour stays where set), clean cards (no circle decorations, contrast fixed, box text fixed), A-Z interleave sort, preview in-hold-out continuous loop, Transform effect (anchor centre, shutter 180), Style & Effects on/off switch (colour/font apply when ON, own text never overwritten), Add-to-timeline matches preview colour/font, side premium bar (Favourites/Recent), Self Test button, Typewriter + Number Counter + Premium Lower Third + Liquid Glass, 1648 templates, Advanced 400, Ctrl+Space fixed, panel zoom, export/import removed."
 }
