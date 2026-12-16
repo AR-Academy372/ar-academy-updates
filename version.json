@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-1.1.0.zip",
-  "notes": "v1.1.0: card same-same/Pop fixed, colour picker fixed, preview 3x then stop, Apply animation fixed, font change fixed, NEW Add to timeline (.mogrt) option."
+  "version": "1.1.1",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-1.1.1.zip",
+  "notes": "v1.1.1: auto-update extract path fixed (Windows /C: drive bug). NOTE: v1.0.4's updater itself is broken, so install v1.1.1 once manually via installer; after that in-panel updates work."
 }
