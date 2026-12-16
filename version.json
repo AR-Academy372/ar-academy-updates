@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-1.2.0.zip",
-  "notes": "v1.2.0: AR Academy Color Studio (hue drag fixed, colour stays where set), clean cards (no circle decorations, contrast fixed, box text fixed), A-Z interleave sort, preview in-hold-out continuous loop, Transform effect (anchor centre, shutter 180), Style & Effects on/off switch (colour/font apply when ON, own text never overwritten), Add-to-timeline matches preview colour/font, side premium bar (Favourites/Recent), Self Test button, Typewriter + Number Counter + Premium Lower Third + Liquid Glass, 1648 templates, Advanced 400, Ctrl+Space fixed, panel zoom, export/import removed."
+  "version": "1.2.1",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-1.2.1.zip",
+  "notes": "v1.2.1: Typography premium per animation (hook=Anton, caption=Inter, documentary=Fraunces serif, handwritten=Caveat, box/label=Montserrat, glass=Manrope), no clipped circle cards, hover preview in-hold-out looping, Color Studio outside-click close, Drag/Add-to-timeline matches preview exactly (no crooked/italic distortion, plain title, preview colour/font), box template fixed, proper Number Counter that really counts 0 to target in Premiere + side-bar Number Counter shortcut. 1648 templates, all v1.2.0 features kept."
 }
