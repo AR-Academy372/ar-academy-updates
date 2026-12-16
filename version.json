@@ -1,5 +1,5 @@
 {
-  "version": "1.2.1",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-1.2.1.zip",
-  "notes": "v1.2.1: Typography premium per animation (hook=Anton, caption=Inter, documentary=Fraunces serif, handwritten=Caveat, box/label=Montserrat, glass=Manrope), no clipped circle cards, hover preview in-hold-out looping, Color Studio outside-click close, Drag/Add-to-timeline matches preview exactly (no crooked/italic distortion, plain title, preview colour/font), box template fixed, proper Number Counter that really counts 0 to target in Premiere + side-bar Number Counter shortcut. 1648 templates, all v1.2.0 features kept."
+  "version": "1.2.2",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-1.2.2.zip",
+  "notes": "v1.2.2 bug-fix round (live Premiere test 2026-12-16): Text Box templates fixed (preview + Apply land dark-on-light like the preview, box background when Premiere exposes it, own text kept); Motion Template / Box Text sections always show their templates (stale search/colour/tier filters cleared on section click); Color Studio drag is set-and-stay in CEP (pointer capture + mouse/touch fallback, colour and hue knob stay where released); search spotlight Ctrl+Space + Ctrl+K + Ctrl+F, outside click closes; Apply works on any selected text/graphic layer keeping its own text (counter counts to the layer's own number); lag reduced (lazy font list, one hover preview, no full grid re-render on Back, debounced speed preview, cached section counts); side bar every button works (Favourites, Recently Used, Search, Color Studio, Number Counter 123, Settings) and never eats clicks. 1648 templates, all v1.2.1 features kept."
 }
