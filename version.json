@@ -1,5 +1,5 @@
 {
-  "version": "2.7.4",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.4.zip",
-  "notes": "v2.7.4: License gate scroll lock - desktop-e scroll kore gate par howa jabe na, grid dekha jabe na. License structure full (device license, remove/enable, owner approve). MOGRT structure ready (AE script + installer copy). 1763 templates."
+  "version": "2.7.5",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.5.zip",
+  "notes": "v2.7.5: Device ID copy fix (clipboard fallback), layer 5 second (animation need hole 10s+), Transform effect-e animation Motion-e noy, shutter angle 180 verified, smooth Bezier. MOGRT generator script fixed (5s/10s, shutter 180/360, Text 1-4 + Position/Scale controls, AR Academy default text). 1763 templates."
 }
