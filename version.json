@@ -1,5 +1,5 @@
 {
-  "version": "2.7.10",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.10.zip",
-  "notes": "v2.7.10: Online verify fix — licenses.json 3 mirror endpoint retry (raw + jsDelivr), owner key online fetch fail holeo active (hash-only embedded), non-owner one-key-one-device unchanged. 1763 templates."
+  "version": "2.7.11",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.11.zip",
+  "notes": "v2.7.11: Owner license key unlimited devices — jekhanei debe cholbe, online verify wait charai instantly active, website+extension. Non-owner one-key-one-device unchanged. 1763 templates."
 }
