@@ -1,5 +1,5 @@
 {
-  "version": "2.1.0",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.1.0.zip",
-  "notes": "v2.1.0: Real sounds from Raihan's sound-design-all.zip (641 packs) matched per animation (26 sounds incl. distinct letters), replacing synthesized tung-tung. 10-agent check round 1 + fixes + round 2 check + fixes: host ES3/JSON/QE, re-apply clear, setColorValue order, colour hue search, font all-weight download, sound OFF/mode cleanup, cut linked unique, installer CRLF/TLS, updater allowlist/timeout/retry."
+  "version": "2.2.0",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.2.0.zip",
+  "notes": "v2.2.0: Transform-first keyframes, re-apply wipes old animation, Undo Apply + Ctrl+Z, smooth baked easing, exact Split all tracks incl audio + Shift+Split delete, font one-click banner, compact inspector, Stop tick, Settings themes own colours, same background, recentered logo."
 }
