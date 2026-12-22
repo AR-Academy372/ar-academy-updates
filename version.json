@@ -1,5 +1,5 @@
 {
-  "version": "2.7.8",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.8.zip",
-  "notes": "v2.7.8: License ekbar Activate korlei active thakbe — refresh/update-e ar key chaibe na, auto re-verify bondho (shudhu Check license-e verify). Ek key ek device, owner key chara; online verify chara entry hobe na. Settings-e Device ID, Key, Active your key. 1763 templates."
+  "version": "2.7.9",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.9.zip",
+  "notes": "v2.7.9: Loop bug fix — pop animation sesh hoye ar slide-left-e jabe na, pop/zoom/slam/elastic scale-only, sideways drift bondho (card+inspector+Premiere). Stale preview restart guard. 1763 templates."
 }
