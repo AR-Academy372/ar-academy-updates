@@ -1,5 +1,5 @@
 {
-  "version": "2.2.0",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.2.0.zip",
-  "notes": "v2.2.0: Transform-first keyframes, re-apply wipes old animation, Undo Apply + Ctrl+Z, smooth baked easing, exact Split all tracks incl audio + Shift+Split delete, font one-click banner, compact inspector, Stop tick, Settings themes own colours, same background, recentered logo."
+  "version": "2.3.0",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.3.0.zip",
+  "notes": "v2.3.0: Grid/List + Compact + Grid Gap, Auto/Hover preview, floating big preview, group sub-filter, 99 new original templates (1527 total, labelled New), Shake section 12 types + Intensity/Duration, settings Export/Import + Reset/Wipe, English/Bangla UI, 6 new themes + Custom Accent + Ambient, command search, quick pin, My Presets, 5 font roles, 9-point Anchor Grid."
 }
