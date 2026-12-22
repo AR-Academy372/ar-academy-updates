@@ -1,5 +1,5 @@
 {
-  "version": "2.4.0",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.4.0.zip",
-  "notes": "v2.4.0: Transform effect keyframes (Geometry2 first, Scale Width/Height, no Motion fallback), Add to timeline text verified (JSON text only, blank clip removed), 1763 templates (236 new AR24 + 14 Tools synced from website), hover preview beautified (gold glow, lift, light sweep)."
+  "version": "2.4.1",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.4.1.zip",
+  "notes": "v2.4.1: Transform effect fix (QE name-only effect objects were rejected, keys went to Motion) — keyframes now land inside Transform, stale Motion keys wiped; Add to timeline tries several installed .mogrt until text verifiably lands, plain Basic Title text written+verified, no blank clip left; 1763 templates."
 }
