@@ -1,5 +1,5 @@
 {
-  "version": "2.7.5",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.5.zip",
-  "notes": "v2.7.5: Device ID copy fix (clipboard fallback), layer 5 second (animation need hole 10s+), Transform effect-e animation Motion-e noy, shutter angle 180 verified, smooth Bezier. MOGRT generator script fixed (5s/10s, shutter 180/360, Text 1-4 + Position/Scale controls, AR Academy default text). 1763 templates."
+  "version": "2.7.6",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.6.zip",
+  "notes": "v2.7.6: License Activate success hole premium welcome message — Successfully signed in, Welcome to AR Academy plugin. v2.7.5-er sob fix shoho (Device ID copy, layer 5s, Transform, shutter 180). 1763 templates."
 }
