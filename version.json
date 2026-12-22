@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.0.0.zip",
-  "notes": "v2.0.0: (1) One-click installer Install-AR-Academy.bat - double-click installs the latest GitHub-connected version (or offline from files beside it); future updates in-panel one click. (2) One analyzed preset file per template inside the extension (presets/, 1,428) + 25 bundled animation sounds (sounds/). Real per-template .mogrt authoring needs After Effects, so the easy error-free Premiere path is used: preset = Transform keyframes (anchor centre, shutter 180) + real Premiere effects; Add to timeline places Premiere's installed editable text .mogrt clip. (3) New Sound switch like Style & Effects: ON puts the animation's own sound clip on a free audio track with Apply/Add (never overwrites existing audio), OFF = no sound. Total still honest 1,428."
+  "version": "2.0.1",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.0.1.zip",
+  "notes": "v2.0.1: AR Academy logo placed (Custom variant 1 Gold Gradient, chosen by Raihan's 'amar mon moto ekta logo diye dao') in the header and side bar of both the website panel and the Premiere extension. Header AR Academy text does not move, light-sweep shine only, as before. Everything else unchanged from v2.0.0 (1,428 templates, Sound switch, presets, one-click installer)."
 }
