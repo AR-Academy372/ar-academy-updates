@@ -1,5 +1,5 @@
 {
-  "version": "2.7.0",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.0.zip",
-  "notes": "v2.7.0: License system — per-device license, Settings License Activate + Device ID, remove/disable/enable via GitHub licenses.json, 10 top tabs, 1763 templates, Sound ON/OFF, one-click installer."
+  "version": "2.7.2",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.2.zip",
+  "notes": "v2.7.2: Header AR Academy brand animation fix (name still, blue gradient, smooth white light-sweep shine, no jump), stop-tick/contrast fixes, license system, framed blue panel theme, 10 top tabs, 1763 templates, Sound ON/OFF, one-click installer."
 }
