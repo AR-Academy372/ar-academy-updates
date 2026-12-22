@@ -1,5 +1,5 @@
 {
-  "version": "2.7.2",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.2.zip",
-  "notes": "v2.7.2: Header AR Academy brand animation fix (name still, blue gradient, smooth white light-sweep shine, no jump), stop-tick/contrast fixes, license system, framed blue panel theme, 10 top tabs, 1763 templates, Sound ON/OFF, one-click installer."
+  "version": "2.7.3",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.3.zip",
+  "notes": "v2.7.3: License gate - panel khullei license screen, key Activate korlei dhoka jabe, remove/revoke hole gate abar ashbe. Sob card background same dark premium, card text boro sposto. MOGRT installer step ready (real .mogrt AE export theke ashbe). 1763 templates, Sound ON/OFF."
 }
