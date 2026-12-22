@@ -1,5 +1,5 @@
 {
-  "version": "2.7.3",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.3.zip",
-  "notes": "v2.7.3: License gate - panel khullei license screen, key Activate korlei dhoka jabe, remove/revoke hole gate abar ashbe. Sob card background same dark premium, card text boro sposto. MOGRT installer step ready (real .mogrt AE export theke ashbe). 1763 templates, Sound ON/OFF."
+  "version": "2.7.4",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.4.zip",
+  "notes": "v2.7.4: License gate scroll lock - desktop-e scroll kore gate par howa jabe na, grid dekha jabe na. License structure full (device license, remove/enable, owner approve). MOGRT structure ready (AE script + installer copy). 1763 templates."
 }
