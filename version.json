@@ -1,5 +1,5 @@
 {
-  "version": "2.5.0",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.5.0.zip",
-  "notes": "v2.5.0: New default theme Blue Red Premium (blue + red + reddish + white, premium, light sweep on header/cards, anchor-pad style). All previous themes remain in Settings. 1763 templates."
+  "version": "2.7.0",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.0.zip",
+  "notes": "v2.7.0: License system — per-device license, Settings License Activate + Device ID, remove/disable/enable via GitHub licenses.json, 10 top tabs, 1763 templates, Sound ON/OFF, one-click installer."
 }
