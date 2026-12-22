@@ -1,5 +1,5 @@
 {
-  "version": "2.3.1",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.3.1.zip",
-  "notes": "v2.3.1: same-animation duplicates separated (14 pairs, 12 distinct Shake card animations), text never clips or leaves the card (auto-fit every line, capped slide travel, Poster Slide Left fixed), readable studio ink, font-load refit, preview loop gap 1.4s."
+  "version": "2.4.0",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.4.0.zip",
+  "notes": "v2.4.0: Transform effect keyframes (Geometry2 first, Scale Width/Height, no Motion fallback), Add to timeline text verified (JSON text only, blank clip removed), 1763 templates (236 new AR24 + 14 Tools synced from website), hover preview beautified (gold glow, lift, light sweep)."
 }
