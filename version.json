@@ -1,5 +1,5 @@
 {
-  "version": "2.7.9",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.9.zip",
-  "notes": "v2.7.9: Loop bug fix — pop animation sesh hoye ar slide-left-e jabe na, pop/zoom/slam/elastic scale-only, sideways drift bondho (card+inspector+Premiere). Stale preview restart guard. 1763 templates."
+  "version": "2.7.10",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.10.zip",
+  "notes": "v2.7.10: Online verify fix — licenses.json 3 mirror endpoint retry (raw + jsDelivr), owner key online fetch fail holeo active (hash-only embedded), non-owner one-key-one-device unchanged. 1763 templates."
 }
