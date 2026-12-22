@@ -1,5 +1,5 @@
 {
-  "version": "2.7.11",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.11.zip",
-  "notes": "v2.7.11: Owner license key unlimited devices — jekhanei debe cholbe, online verify wait charai instantly active, website+extension. Non-owner one-key-one-device unchanged. 1763 templates."
+  "version": "2.7.12",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.12.zip",
+  "notes": "v2.7.12: .mogrt per-animation build ready - all 1763 checked one by one (Number 1..1763 report), AE generator now uses per-line direction + motion variant + font + effects from panel data, no animation-identical duplicates, resume-safe export, installer carries tools. Real .mogrt export runs in After Effects (test 5 first) or Premiere seed clone. 1763 templates."
 }
