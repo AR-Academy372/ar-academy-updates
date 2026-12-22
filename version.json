@@ -1,5 +1,5 @@
 {
-  "version": "2.3.0",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.3.0.zip",
-  "notes": "v2.3.0: Grid/List + Compact + Grid Gap, Auto/Hover preview, floating big preview, group sub-filter, 99 new original templates (1527 total, labelled New), Shake section 12 types + Intensity/Duration, settings Export/Import + Reset/Wipe, English/Bangla UI, 6 new themes + Custom Accent + Ambient, command search, quick pin, My Presets, 5 font roles, 9-point Anchor Grid."
+  "version": "2.3.1",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.3.1.zip",
+  "notes": "v2.3.1: same-animation duplicates separated (14 pairs, 12 distinct Shake card animations), text never clips or leaves the card (auto-fit every line, capped slide travel, Poster Slide Left fixed), readable studio ink, font-load refit, preview loop gap 1.4s."
 }
