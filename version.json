@@ -1,5 +1,5 @@
 {
-  "version": "2.0.1",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.0.1.zip",
-  "notes": "v2.0.1: AR Academy logo placed (Custom variant 1 Gold Gradient, chosen by Raihan's 'amar mon moto ekta logo diye dao') in the header and side bar of both the website panel and the Premiere extension. Header AR Academy text does not move, light-sweep shine only, as before. Everything else unchanged from v2.0.0 (1,428 templates, Sound switch, presets, one-click installer)."
+  "version": "2.1.0",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.1.0.zip",
+  "notes": "v2.1.0: Real sounds from Raihan's sound-design-all.zip (641 packs) matched per animation (26 sounds incl. distinct letters), replacing synthesized tung-tung. 10-agent check round 1 + fixes + round 2 check + fixes: host ES3/JSON/QE, re-apply clear, setColorValue order, colour hue search, font all-weight download, sound OFF/mode cleanup, cut linked unique, installer CRLF/TLS, updater allowlist/timeout/retry."
 }
