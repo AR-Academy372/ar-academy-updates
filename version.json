@@ -1,5 +1,5 @@
 {
-  "version": "2.4.1",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.4.1.zip",
-  "notes": "v2.4.1: Transform effect fix (QE name-only effect objects were rejected, keys went to Motion) — keyframes now land inside Transform, stale Motion keys wiped; Add to timeline tries several installed .mogrt until text verifiably lands, plain Basic Title text written+verified, no blank clip left; 1763 templates."
+  "version": "2.5.0",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.5.0.zip",
+  "notes": "v2.5.0: New default theme Blue Red Premium (blue + red + reddish + white, premium, light sweep on header/cards, anchor-pad style). All previous themes remain in Settings. 1763 templates."
 }
