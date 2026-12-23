@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T23:33:23.895Z",
+  "updatedAt": "2026-12-23T19:51:40.909Z",
   "licenses": [
     {
       "hash": "9275597ea3c2982b6978201653a4ea8a43f82b2ccabd7b446eb4dd06b21011ca",
@@ -13,6 +13,12 @@
       "hash": "a53559eeb0941562233b6a97c7967b33739e752fb00f5b1d07af167a5c0b7982",
       "deviceHash": "cf912443dcd386505d6ffc5ecc4decb777ad71213a8eecb627e17e1846c20368",
       "expires": "",
+      "status": "active"
+    },
+    {
+      "hash": "ed1222d4a6391a38208328b788401480503a0b40c7f9180abe1285b07e128cb4",
+      "deviceHash": "cf912443dcd386505d6ffc5ecc4decb777ad71213a8eecb627e17e1846c20368",
+      "expires": "2027-01-22",
       "status": "active"
     }
   ],
