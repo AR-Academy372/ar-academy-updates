@@ -1,5 +1,5 @@
 {
-  "version": "2.8.3",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.3.zip",
-  "notes": "v2.8.3: header top stroke fixed - one continuous gradient ring along the whole top edge of the framed shape curving down both rounded corners, no abruptly-stopping cut segment on the right (old animated 220% background removed; render-verified). Owner license welcome premium (owner key only), license persistence (activate once, never asks again), 1763 .mogrt download together inside extension zip + installer/one-click update flat-copy with verification. Live Premiere/Chrome test of v2.8.3 still pending."
+  "version": "2.8.4",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.4.zip",
+  "notes": "v2.8.4: all 1763 template names audited and fixed - every name unique, short and animation-accurate; card name == inspector name == search name; plan/preview tool names removed (Audio Studio, Auto Captions, AutoZoom now plain names); old names kept in keywords; presets and 1763 Premiere-native .mogrt regenerated with the new names, structural verify 1763/1763. Owner license welcome, license persistence and header stroke fixes kept. Live Premiere/Chrome test of v2.8.4 still pending."
 }
