@@ -1,5 +1,5 @@
 {
-  "version": "2.8.1",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.1.zip",
-  "notes": "v2.8.1: license persistence fix (activate once, owner key included, never asks again incl. after updates), shine fix 2 (band fully off resting text, header pinned shine-only, host Alpha Glow rest->peak->rest), 1763 .mogrt regenerated with unique animation signatures 1763/1763 (structural verified; live Premiere 2026 import test pending - test first 5), per-device license (owner key unlimited), installer offline bundled-zip (incl. 2-Installer ..\\1-Extension) + flat .mogrt copy with destination count assert, 1763 templates/presets, 28 sounds, tools included. Live Premiere/Chrome test of v2.8.1 still pending."
+  "version": "2.8.2",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.2.zip",
+  "notes": "v2.8.2: owner license welcome different premium (Welcome, owner / Welcome to Owner License, owner key only; normal license keeps Successfully signed in / Welcome to AR Academy plugin), header top gradient stroke follows framed rounded shape smoothly, 1763 .mogrt download together inside extension zip + installer and one-click update flat-copy to Motion Graphics Templates with exact/per-file verification. Live Premiere/Chrome test pending."
 }
