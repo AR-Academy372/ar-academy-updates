@@ -1,5 +1,5 @@
 {
-  "version": "2.8.4",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.4.zip",
-  "notes": "v2.8.4: all 1763 template names audited and fixed - every name unique, short and animation-accurate; card name == inspector name == search name; plan/preview tool names removed (Audio Studio, Auto Captions, AutoZoom now plain names); old names kept in keywords; presets and 1763 Premiere-native .mogrt regenerated with the new names, structural verify 1763/1763. Owner license welcome, license persistence and header stroke fixes kept. Live Premiere/Chrome test of v2.8.4 still pending."
+  "version": "2.8.5",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.5.zip",
+  "notes": "v2.8.5: owner license persistence root-cause fix - activate dual-writes partitioned + unpartitioned (Storage Access handle) with read-back verify before welcome; load re-activates a prior Storage Access grant and holds the gate during async recovery, so the owner key is never asked again after one Activate, including after refresh/update. 1763 templates/.mogrt unchanged. Live Premiere/Chrome test of v2.8.5 still pending."
 }
