@@ -1,5 +1,5 @@
 {
-  "version": "2.7.12",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.7.12.zip",
-  "notes": "v2.7.12: .mogrt per-animation build ready - all 1763 checked one by one (Number 1..1763 report), AE generator now uses per-line direction + motion variant + font + effects from panel data, no animation-identical duplicates, resume-safe export, installer carries tools. Real .mogrt export runs in After Effects (test 5 first) or Premiere seed clone. 1763 templates."
+  "version": "2.8.0",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.0.zip",
+  "notes": "v2.8.0: 1763 Premiere-native .mogrt included (structural verified 1763/1763; live Premiere 2026 import test pending - test first 5), shine fixed (Alpha Glow), per-device license (owner key unlimited), Style OFF respected on Add (animation + text only), card loop + bounce inspector rotation zero for pop/zoom/slam/elastic/bounce, installer offline bundled-zip (incl. 2-Installer ..\\1-Extension) + checked .mogrt copy with destination count assert, 1763 templates/presets, 28 sounds, tools included. Live Premiere/Chrome test of v2.8.0 still pending."
 }
