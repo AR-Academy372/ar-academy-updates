@@ -1,5 +1,5 @@
 {
-  "version": "2.8.8",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.8.zip",
-  "notes": "v2.8.8: template list fix - website cardInk helper synced (initial render threw, grid empty 0/0, Bengali template-list error banner), duplicate V240 build guarded so count is exactly 1,763 not 1,999; activation loads all templates. Live Premiere/Chrome test pending."
+  "version": "2.8.9",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.9.zip",
+  "notes": "v2.8.9: Tools preview animation (Audio waveform/EQ, Auto Captions word pop, AutoZoom punch-in, Podcast/Split) in card/float/inspector, plan-only labels removed, shine once cascade fix, float double sweep + counter dup fix. Live Premiere/Chrome test pending."
 }
