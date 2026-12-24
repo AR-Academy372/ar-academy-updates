@@ -1,5 +1,5 @@
 {
-  "version": "2.8.11",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.11.zip",
-  "notes": "v2.8.11: Owner gate re-ask root fix 2 (storage-access stayed prompt, grant never landed, no shared copy, new Device ID per partition). Activate requests Storage Access gesture-first, dual-write shared copy read-back verified, denial surfaced with retry, restore Allow flow explicit, Device ID persisted immediately. Live Premiere/Chrome test pending."
+  "version": "2.8.12",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.12.zip",
+  "notes": "v2.8.12: .mogrt animation quality regenerate all 1763 (clearer in-hold-out, weak motions stronger, no abrupt visible end, bigger text); personal pack now real .mogrt 1210 (Slide 553 + Gaussian Blur 151 + Premium Text 506), not JSON. Live Premiere/Chrome import test pending."
 }
