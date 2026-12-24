@@ -1,5 +1,5 @@
 {
-  "version": "2.8.9",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.9.zip",
-  "notes": "v2.8.9: Tools preview animation (Audio waveform/EQ, Auto Captions word pop, AutoZoom punch-in, Podcast/Split) in card/float/inspector, plan-only labels removed, shine once cascade fix, float double sweep + counter dup fix. Live Premiere/Chrome test pending."
+  "version": "2.8.10",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.10.zip",
+  "notes": "v2.8.10: License re-ask root fix (partitioned storage: gate restore button recovers previous activation, stable Device ID, cep.fs fallback, deterministic CEP device, Cache mirror, storage diagnostic). Live Premiere/Chrome test pending."
 }
