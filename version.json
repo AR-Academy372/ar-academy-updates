@@ -1,5 +1,5 @@
 {
-  "version": "2.8.10",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.10.zip",
-  "notes": "v2.8.10: License re-ask root fix (partitioned storage: gate restore button recovers previous activation, stable Device ID, cep.fs fallback, deterministic CEP device, Cache mirror, storage diagnostic). Live Premiere/Chrome test pending."
+  "version": "2.8.11",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.11.zip",
+  "notes": "v2.8.11: Owner gate re-ask root fix 2 (storage-access stayed prompt, grant never landed, no shared copy, new Device ID per partition). Activate requests Storage Access gesture-first, dual-write shared copy read-back verified, denial surfaced with retry, restore Allow flow explicit, Device ID persisted immediately. Live Premiere/Chrome test pending."
 }
