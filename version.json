@@ -1,5 +1,5 @@
 {
-  "version": "2.8.22",
-  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.22.zip",
-  "notes": "v2.8.22: Creator Studio in Tools tab - dual-language caption SRT merge, clickable transcript, thumbnail tester, publish assistant, handwriting/kinetic preview, caption health check + auto-fix SRT. Panel + file export, honest notes where no translation/AI/Premiere-direct. 1787 templates, names unchanged. Live test pending."
+  "version": "2.8.23",
+  "zipUrl": "https://raw.githubusercontent.com/AR-Academy372/ar-academy-updates/main/AR-Academy-2.8.23.zip",
+  "notes": "v2.8.23: .mogrt AE path fixes - skip-trap warning + empty/writable folder check, expose() return/controller-count check, per-line Text Color control, templates.json 1787 sync incl Education 24, Bengali first5 AE export README. 1787 templates, names unchanged. Live AE/Premiere test pending (first 5)."
 }
